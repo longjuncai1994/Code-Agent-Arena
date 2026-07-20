@@ -1,0 +1,32 @@
+# Node / Python 运行时缓存
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 临时评分计算脚本（如果生成）
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 日志
+*.log
+logs/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 不排除任何 .md 文件（所有答案和评分都是仓库内容）
